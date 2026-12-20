@@ -17,7 +17,7 @@ window.duaOpen=function(i){
   var box=b.parentNode,h2=document.querySelector(".is h2"),ms=box.querySelectorAll(".is-s"),m=ms[ms.length-1];
   var txt=(h2?h2.textContent.replace(/^[^A-Za-z\u0600-ۿ]+/,""):"")+". "+(m?m.textContent:"");
   var s=document.createElement("span");s.id="dua-rd-txt";s.setAttribute("data-t",txt);s.style.display="none";box.appendChild(s);
-  var r=document.createElement("button");r.id="dua-rd";r.className="btn";r.setAttribute("onclick","duaRead()");
+  var r=document.createElement("button");r.id="dua-rd";r.className="btn alt";r.setAttribute("onclick","duaRead()");
   r.textContent="📢 "+(AR()?"اقرأ بصوت عال":"Read out loud");
   box.appendChild(document.createTextNode(" "));box.appendChild(r)}catch(e){}};
 var oh=window.duaHome;if(typeof oh==="function")window.duaHome=function(){stop();oh()};
